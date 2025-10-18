@@ -1,13 +1,23 @@
 {
   "files": {
-    "main.css": "/PlantPal/static/css/main.78d8a3c3.css",
-    "main.js": "/PlantPal/static/js/main.3c1cf618.js",
+    "main.css": "/PlantPal/static/css/main.befa45f6.css",
+    "main.js": "/PlantPal/static/js/main.2cecb560.js",
+    "static/media/intro.png": "/PlantPal/static/media/intro.7d8d89bea922476f3ec6.png",
+    "static/media/snakeplant.png": "/PlantPal/static/media/snakeplant.c64167f77d33af7d9b09.png",
+    "static/media/spiderplant.png": "/PlantPal/static/media/spiderplant.fed0e226537538c7628e.png",
+    "static/media/logo.png": "/PlantPal/static/media/logo.cbe9e166ead32b664599.png",
+    "static/media/moneyplant.jpeg": "/PlantPal/static/media/moneyplant.2183358132c1ceff6786.jpeg",
+    "static/media/arecapalm.jpg": "/PlantPal/static/media/arecapalm.24c85a08c6b62dc6a44b.jpg",
+    "static/media/lavender.jpeg": "/PlantPal/static/media/lavender.e17c4d65574e6660bdce.jpeg",
+    "static/media/aloevera.jpeg": "/PlantPal/static/media/aloevera.570ce94905f4aca5b2bb.jpeg",
+    "static/media/peacelily.jpeg": "/PlantPal/static/media/peacelily.a786d7ddf5d0cf0f5087.jpeg",
+    "static/media/bambooplant.jpeg": "/PlantPal/static/media/bambooplant.f751e59f714d3fa5f25f.jpeg",
     "index.html": "/PlantPal/index.html",
-    "main.78d8a3c3.css.map": "/PlantPal/static/css/main.78d8a3c3.css.map",
-    "main.3c1cf618.js.map": "/PlantPal/static/js/main.3c1cf618.js.map"
+    "main.befa45f6.css.map": "/PlantPal/static/css/main.befa45f6.css.map",
+    "main.2cecb560.js.map": "/PlantPal/static/js/main.2cecb560.js.map"
   },
   "entrypoints": [
-    "static/css/main.78d8a3c3.css",
-    "static/js/main.3c1cf618.js"
+    "static/css/main.befa45f6.css",
+    "static/js/main.2cecb560.js"
   ]
 }
